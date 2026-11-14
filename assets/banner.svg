@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kim Yihyung — front-end developer portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset="0.55" stop-color="#0a1018"/>
+      <stop offset="1" stop-color="#111a26"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ef2b0" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#6ef2b0"/>
+      <stop offset="0.7" stop-color="#7fb0ff"/>
+      <stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6ef2b0" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#6ef2b0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7fb0ff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <ellipse cx="1010" cy="60" rx="320" ry="220" fill="url(#glow2)"/>
+  <ellipse cx="150" cy="290" rx="300" ry="200" fill="url(#glow1)"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.10">
+    <circle cx="1015" cy="120" r="78"/>
+    <circle cx="1015" cy="120" r="118"/>
+    <circle cx="1015" cy="120" r="160"/>
+  </g>
+  <circle cx="1015" cy="120" r="5" fill="#6ef2b0"/>
+  <circle cx="1133" cy="120" r="3" fill="#7fb0ff"/>
+  <circle cx="1015" cy="280" r="2.5" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="890" cy="42" r="2" fill="#ffffff" fill-opacity="0.35"/>
+
+  <text x="72" y="104" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="7" fill="#6ef2b0">FRONT-END DEVELOPER</text>
+
+  <text x="70" y="182" font-family="Georgia,'Times New Roman',serif" font-size="66" fill="#f5f2ea">Kim Yihyung</text>
+  <text x="72" y="222" font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="21" fill="#9fb0c4" letter-spacing="1">김이형 · 웹을 직접 짓고, 직접 띄웁니다</text>
+
+  <rect x="72" y="248" width="330" height="2" fill="url(#line)"/>
+
+  <text x="72" y="282" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="1.6" fill="#7d8b9c">Zero-upload browser tools · Three.js / WebGL rooms · Fast static sites</text>
+</svg>
